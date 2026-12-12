@@ -5,3 +5,5 @@ A collection of small, handy scripts. Each one lives in its own folder with a RE
 | Script | What it does |
 |---|---|
 | [tidal/delete_empty_tidal_playlists.py](tidal/) | Finds and deletes empty Tidal playlists you created, after you review the list and confirm. |
+| [scan-tools/nmaptocsv.py](scan-tools/) | Converts Nmap normal or grepable output into a CSV (third-party, LGPL v3). Python 2. |
+| [scan-tools/scanconvert.py](scan-tools/) | Splits masscan XML results into one host list per open port. Python 2. |
