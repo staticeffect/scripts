@@ -155,8 +155,6 @@
 /admin_
 /admin/
 /Admin/
-/admin/
-/Admin/
 /admin0
 /admin1/
 /admin2/
@@ -211,7 +209,6 @@
 /administrative/login_history
 /administrator/
 /Administrator/
-/administrator/
 /administrator/.htaccess
 /administrator/logs
 /administrator.php
@@ -331,7 +328,6 @@
 /apl/
 /app/
 /App/
-/app/
 /app/bin
 /appcache.manifest
 /app/composer.json
@@ -406,7 +402,6 @@
 /arc/
 /archive/
 /Archive/
-/archive/
 /archive.html
 /archive.jsp
 /archive.php
@@ -483,7 +478,6 @@
 /azureadmin/
 /b/
 /B/
-/b/
 /b0/
 /b1/
 /b2/
@@ -649,7 +643,6 @@
 /bookmark.php
 /books/
 /Books/
-/books/
 /boot/
 /bootstrap/
 /Border.html
@@ -708,7 +701,6 @@
 /.bzr/README
 /c/
 /C/
-/c/
 /c0/
 /c1/
 /c100.php
@@ -726,7 +718,6 @@
 /.cache/
 /cache/
 /Cache/
-/cache/
 /cache.html
 /cache.jsp
 /cache.php
@@ -735,7 +726,6 @@
 /caip/
 /calendar/
 /Calendar/
-/calendar/
 /calendar.html
 /calendar.jsp
 /calendar.php
@@ -963,7 +953,6 @@
 /common/
 /Common/
 /COMMON/
-/common/
 /common/config/api.ini
 /common/config/db.ini
 /common.html
@@ -1010,12 +999,6 @@
 /.conf
 /conf/
 /.config
-/config/
-/Config/
-/config/
-/Config/
-/config/
-/Config/
 /config/
 /Config/
 /config/apc.php
@@ -1279,7 +1262,6 @@
 /csr/
 /css/
 /CSS/
-/css/
 /CSSDefinition.html
 /CSSDefinition.jsp
 /CSSDefinition.php
@@ -1320,7 +1302,6 @@
 /.cvs
 /CVS/
 /cvs/
-/CVS/
 /.cvsignore
 /.cvsignore/
 /CVS/Root
@@ -1333,7 +1314,6 @@
 /cz/
 /d/
 /D/
-/d/
 /d0/
 /d0maine.php
 /d0main.php
@@ -1358,7 +1338,6 @@
 /_data/
 /data/
 /Data/
-/data/
 /dataBackup/
 /data/backups/
 /database
@@ -1416,7 +1395,6 @@
 /DB
 /db/
 /Db/
-/db/
 /db1.mdb
 /db1.sqlite
 /db2
@@ -1468,7 +1446,6 @@
 /de_DE.php
 /default/
 /Default/
-/default/
 /default1/
 /default_address.html
 /default_address.jsp
@@ -1515,7 +1492,6 @@
 /default_message.php
 /default.php
 /Default.php
-/default.php
 /default_raw.html
 /default_raw.jsp
 /default_raw.php
@@ -1596,7 +1572,6 @@
 /disk1/
 /Disk1/
 /DISK1/
-/disk1/
 /dist/
 /dists/
 /d.jsp
@@ -1612,7 +1587,6 @@
 /.dockerignore
 /docs/
 /Docs/
-/docs/
 /doctrine/schema/eirec.yml
 /doctrine/schema/tmx.yml
 /document/
@@ -1620,7 +1594,6 @@
 /documentation/config.yml
 /documents/
 /Documents/
-/documents/
 /domcfg.nsf/
 /domit/
 /dom.php
@@ -1628,7 +1601,6 @@
 /dos/
 /Dos/
 /DOS/
-/dos/
 /download/
 /downloader/cache.cfg
 /downloader/connect.cfg
@@ -1644,13 +1616,11 @@
 /download/users.csv
 /d.php
 /D.php
-/d.php
 /dragresizetable/
 /dra.php
 /Driver/
 /drivers/
 /DRIVERS/
-/drivers/
 /drupal/
 /dsl/
 /.DS_Store
@@ -1679,8 +1649,6 @@
 /dumps/
 /dump.sql
 /Dump.sql
-/dump.sql
-/Dump.sql
 /dump.sqlite
 /dump.sql.old
 /dump.tar
@@ -1696,7 +1664,6 @@
 /dz.php
 /e/
 /E/
-/e/
 /e0/
 /e1/
 /e2/
@@ -1758,7 +1725,6 @@
 /.elc
 /element/
 /Element/
-/element/
 /element.html
 /element.jsp
 /element.php
@@ -1945,7 +1911,6 @@
 /extras/
 /f/
 /F/
-/f/
 /f1/
 /f2/
 /fa/
@@ -1959,7 +1924,6 @@
 /FAQ
 /faq/
 /FAQ/
-/faq/
 /faq.html
 /faq.jsp
 /faq.php
@@ -1981,8 +1945,6 @@
 /fck_docprops/
 /fckeditor
 /FCKeditor
-/fckeditor/
-/FCKeditor/
 /fckeditor/
 /FCKeditor/
 /FCKeditor2/
@@ -2029,7 +1991,6 @@
 /features/
 /feed/
 /Feed/
-/feed/
 /feedcreator.html
 /feedcreator.jsp
 /feedcreator.php
@@ -2069,7 +2030,6 @@
 /.filemgr-tmp
 /file.php
 /File.php
-/file.php
 /_files
 /files/
 /Files.html
@@ -2095,7 +2055,6 @@
 /file_upload.shtm
 /filter/
 /Filter/
-/filter/
 /Filter.html
 /Filter.jsp
 /Filter.php
@@ -2111,7 +2070,6 @@
 /flags/
 /flash/
 /Flash/
-/flash/
 /flashFXP.ini
 /flex/
 /.flowconfig
@@ -2121,7 +2079,6 @@
 /folders/
 /font/
 /Font/
-/font/
 /Font.html
 /Font.jsp
 /Font.php
@@ -2137,7 +2094,6 @@
 /footer.php
 /form/
 /Form/
-/form/
 /format/
 /format.html
 /format.jsp
@@ -2233,7 +2189,6 @@
 /fy/
 /g/
 /G/
-/g/
 /ga/
 /gacl_api.class.html
 /gacl_api.class.jsp
@@ -2279,7 +2234,6 @@
 /generic/
 /geo/
 /Geo/
-/geo/
 /geo_zones.html
 /geo_zones.jsp
 /geo_zones.php
@@ -2394,7 +2348,6 @@
 /Gzip.php
 /h/
 /H/
-/h/
 /handler/
 /hardware/
 /hardy/
@@ -2421,10 +2374,8 @@
 /he_IL/
 /help/
 /HELP/
-/help/
 /helper/
 /Helper/
-/helper/
 /helper.html
 /helper.jsp
 /helper.php
@@ -2501,7 +2452,6 @@
 /.htgroup
 /html/
 /HTML/
-/html/
 /html4strict.html
 /html4strict.jsp
 /html4strict.php
@@ -2550,7 +2500,6 @@
 /hw/
 /i/
 /I/
-/i/
 /i18n/
 /i386/
 /ias/
@@ -2597,7 +2546,6 @@
 /I.jsp
 /image/
 /Image/
-/image/
 /ImageEditor.html
 /ImageEditor.jsp
 /ImageEditor.php
@@ -2613,7 +2561,6 @@
 /Image.php
 /images/
 /Images/
-/images/
 /images1.html
 /images1.jsp
 /images1.php
@@ -2629,7 +2576,6 @@
 /imapd/
 /img/
 /IMG/
-/img/
 /Img.html
 /Img.jsp
 /Img.php
@@ -2748,7 +2694,6 @@
 /install.pgsql.txt
 /install.php
 /INSTALL.php
-/install.php
 /install.sql
 /install.txt
 /Install.txt
@@ -2772,7 +2717,6 @@
 /io.php
 /i.php
 /I.php
-/i.php
 /is_IS/
 /iso/
 /isos/
@@ -2800,7 +2744,6 @@
 /i.zip
 /j/
 /J/
-/j/
 /ja/
 /ja_JP/
 /ja_JP.html
@@ -2867,7 +2810,6 @@
 /judging.php
 /k/
 /K/
-/k/
 /k2.html
 /k2.jsp
 /k2.php
@@ -2895,7 +2837,6 @@
 /K.php
 /l/
 /L/
-/l/
 /l0gs.txt
 /L3b.php
 /la/
@@ -2910,7 +2851,6 @@
 /langs/
 /language/
 /Language/
-/language/
 /language_files/
 /language.html
 /language.jsp
@@ -3000,7 +2940,6 @@
 /linusadmin-phpinfo.php
 /linux/
 /Linux/
-/linux/
 /list/
 /listcommands/
 /list_emails
@@ -3071,7 +3010,6 @@
 /.log
 /log/
 /Log/
-/log/
 /log_1.txt
 /_log/access_log
 /_log/access-log
@@ -3120,7 +3058,6 @@
 /_logs/
 /logs/
 /Logs/
-/logs/
 /_logs/access_log
 /_logs/access-log
 /_logs/access.log
@@ -3162,7 +3099,6 @@
 /.lynx_cookies
 /m/
 /M/
-/m/
 /__ma/
 /ma/
 /mac/
@@ -3175,7 +3111,6 @@
 /magmi/conf/magmi.ini
 /mail/
 /Mail/
-/mail/
 /.mail_aliases
 /mail_fetch/
 /mailform.html
@@ -3246,7 +3181,6 @@
 /master/portquotes_new/admin.log
 /math/
 /Math/
-/math/
 /matrix/
 /maui/
 /mbstring/
@@ -3255,7 +3189,6 @@
 /mcpuk/
 /media/
 /Media/
-/media/
 /media/export-criteo.xml
 /media.html
 /media_index/
@@ -3308,7 +3241,6 @@
 /.mergesources.yml
 /message/
 /Message/
-/message/
 /message_details/
 /message.html
 /message.jsp
@@ -3338,7 +3270,6 @@
 /m_images/
 /mime/
 /MIME/
-/mime/
 /mime.html
 /mime.jsp
 /mime.php
@@ -3385,7 +3316,6 @@
 /.modgit/
 /modifier/
 /Modifier/
-/modifier/
 /modinfo.html
 /modinfo.jsp
 /modinfo.php
@@ -3445,13 +3375,10 @@
 /mrtg.cfg
 /ms/
 /MS/
-/ms/
 /msadc/
 /MSADC/
-/msadc/
 /msft/
 /MSFT/
-/msft/
 /.msi
 /msi/
 /msn/
@@ -3467,7 +3394,6 @@
 /museum.php
 /music/
 /Music/
-/music/
 /mutt/
 /mw-config/
 /.mweval_history
@@ -3508,7 +3434,6 @@
 /mysql.sql
 /n/
 /N/
-/n/
 /Name.html
 /Name.jsp
 /Name.php
@@ -3549,7 +3474,6 @@
 /new.php
 /news/
 /NEWS/
-/news/
 /newsfeed/
 /newsfeed.html
 /newsfeed.jsp
@@ -3628,7 +3552,6 @@
 /nwclient/
 /o/
 /O/
-/o/
 /o2k7/
 /object.html
 /Object.html
@@ -3723,7 +3646,6 @@
 /oxford/
 /p/
 /P/
-/p/
 /package.json
 /_packager/
 /Packages/
@@ -3843,7 +3765,6 @@
 /pear/
 /PEAR/
 /Pear/
-/pear/
 /PEAR5.html
 /PEAR5.jsp
 /PEAR5.php
@@ -4007,7 +3928,6 @@
 /pl_PL.php
 /plugin/
 /Plugin/
-/plugin/
 /plugin.html
 /plugin.jsp
 /plugin.php
@@ -4068,7 +3988,6 @@
 /post.php
 /p.php
 /P.php
-/p.php
 /pre/
 /prefetch.txt
 /prefs/
@@ -4176,7 +4095,6 @@
 /.python-eggs
 /q/
 /Q/
-/q/
 /qa/
 /q.html
 /Q.html
@@ -4194,7 +4112,6 @@
 /question/
 /r/
 /R/
-/r/
 /r00t.php
 /r57eng.php
 /r57.php
@@ -4281,7 +4198,6 @@
 /RenameFolder.php
 /renderer/
 /Renderer/
-/renderer/
 /Renderer.html
 /Renderer.jsp
 /Renderer.php
@@ -4350,7 +4266,6 @@
 /rpc/
 /r.php
 /R.php
-/r.php
 /rpm/
 /rss/
 /rss.html
@@ -4389,7 +4304,6 @@
 /rvtheme_admin/
 /s/
 /S/
-/s/
 /s3/
 /.s3backupstatus
 /.s3cfg
@@ -4417,7 +4331,6 @@
 /_samples/
 /samples/
 /Samples/
-/samples/
 /sample.txt
 /sample.txt~
 /sanfran/
@@ -4440,13 +4353,11 @@
 /scriptaculous/
 /scripts/
 /Scripts/
-/scripts/
 /scripts/setup.php
 /.scrutinizer.yml
 /sdk/
 /search/
 /Search/
-/search/
 /searchform.html
 /searchform.jsp
 /searchform.php
@@ -4493,7 +4404,6 @@
 /sequent/
 /Server/
 /server/
-/Server/
 /server.cfg
 /server.html
 /Server.html
@@ -4515,7 +4425,6 @@
 /services
 /services/
 /Services/
-/services/
 /servlet/
 /servlet/Oracle.xml.xsql.XSQLServlet/soapdocs/webapps/soap/WEB-INF/config/soapConfig.xml
 /servlet/oracle.xml.xsql.XSQLServlet/xsql/lib/XSQLConfig.xml
@@ -4573,10 +4482,8 @@
 /settings.yml
 /setup/
 /SETUP/
-/setup/
 /setupdir/
 /SETUPDIR/
-/setupdir/
 /setup.html
 /setup.jsp
 /setup.php
@@ -4799,7 +4706,6 @@
 /stars/
 /stat/
 /Stat/
-/stat/
 /statistics/
 /stats
 /stats/
@@ -4935,7 +4841,6 @@
 /sysbackup
 /syslog/
 /system/
-/system/
 /system32/
 /system/cron/cron.txt
 /system/error.txt
@@ -4945,7 +4850,6 @@
 /.system/sitemap.xml
 /t/
 /T/
-/t/
 /t00.php
 /ta/
 /tab/
@@ -4963,7 +4867,6 @@
 /tac/
 /tag/
 /Tag/
-/tag/
 /tag.html
 /tag.jsp
 /tag.php
@@ -5015,14 +4918,12 @@
 /temp.jsp
 /template/
 /TEMPLATE/
-/template/
 /TemplateCache/
 /template.html
 /template.jsp
 /template.php
 /templates/
 /Templates/
-/templates/
 /templates/beez/index.php
 /templates_c/
 /templates.html
@@ -5190,7 +5091,6 @@
 /tools
 /tools/
 /Tools/
-/tools/
 /tools/_backups/
 /tools.html
 /tools.jsp
@@ -5233,7 +5133,6 @@
 /typo3/phpmyadmin/scripts/setup.php
 /u/
 /U/
-/u/
 /phpMemcachedAdmin/
 /uber/phpMyAdmin/
 /uber/phpMyAdminBackup/
@@ -5374,7 +5273,6 @@
 /utf8.php
 /util/
 /Util/
-/util/
 /util.html
 /utilities/
 /util.jsp
@@ -5382,7 +5280,6 @@
 /utils/
 /v/
 /V/
-/v/
 /v2/
 /.vacation.cache
 /.vagrant
@@ -5416,7 +5313,6 @@
 /.version
 /version/
 /VERSION/
-/version/
 /version.html
 /version.jsp
 /version.php
@@ -5432,7 +5328,6 @@
 /videos/
 /view/
 /View/
-/view/
 /ViewCode.asp/
 /view.html
 /view.jsp
@@ -5473,7 +5368,6 @@
 /vtund.conf
 /w/
 /W/
-/w/
 /waves/
 /wcx_ftp.ini
 /.web
@@ -5567,7 +5461,6 @@
 /win9x/
 /windows/
 /WINDOWS/
-/windows/
 /win.ini/
 /WINME/
 /winnt/
@@ -5658,7 +5551,6 @@
 /wysiwyg/
 /x/
 /X/
-/x/
 /x86_64/
 /xampp/
 /xampp/phpmyadmin/
@@ -5676,7 +5568,6 @@
 /xls/
 /xml/
 /XML/
-/xml/
 /xml/_common.xml
 /xml/common.xml
 /xml.html
@@ -5696,7 +5587,6 @@
 /xp/
 /x.php
 /X.php
-/x.php
 /xphperrors.log
 /xsl/
 /xsl/_common.xsl

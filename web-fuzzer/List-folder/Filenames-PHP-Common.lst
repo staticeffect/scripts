@@ -16,8 +16,6 @@
 /apc.php
 /a.php
 /A.php
-/a.php
-/A.php
 /application.php
 /April04_schedule.php
 /april4videos.php
@@ -58,8 +56,6 @@
 /bookmark.php
 /border.php
 /Border.php
-/b.php
-/B.php
 /b.php
 /B.php
 /browser.php
@@ -125,8 +121,6 @@
 /cp_functions.php
 /c.php
 /C.php
-/c.php
-/C.php
 /create_account.php
 /CreateFolder.php
 /create.php
@@ -146,8 +140,6 @@
 /database.mysqli.php
 /database.php
 /date.php
-/db.php
-/DB.php
 /db.php
 /DB.php
 /debug.php
@@ -174,7 +166,6 @@
 /deletefilebp.php
 /deletefile.php
 /deleteFile.php
-/deletefile.php
 /DeleteFile.php
 /DeleteFolder.php
 /delete.php
@@ -186,8 +177,6 @@
 /dig.php
 /download.php
 /downloads.php
-/d.php
-/D.php
 /d.php
 /D.php
 /eaccelerator.php
@@ -202,16 +191,12 @@
 /emailcloak.php
 /email.php
 /Email.php
-/email.php
-/Email.php
 /empty.php
 /Empty.php
 /english.php
 /eng.php
 /en.php
 /en_US.php
-/e.php
-/E.php
 /e.php
 /E.php
 /error.php
@@ -245,7 +230,6 @@
 /file_manager.php
 /file.php
 /File.php
-/file.php
 /Files.php
 /FileUpload.php
 /Filter.php
@@ -256,8 +240,6 @@
 /format.php
 /form.php
 /forums.php
-/f.php
-/F.php
 /f.php
 /F.php
 /framework.php
@@ -291,8 +273,6 @@
 /gmail.php
 /g.php
 /G.php
-/g.php
-/G.php
 /groupcp.php
 /group.php
 /groups.php
@@ -310,8 +290,6 @@
 /horiz.php
 /h.php
 /H.php
-/h.php
-/H.php
 /html4strict.php
 /HTMLDefinition.php
 /html.php
@@ -322,8 +300,6 @@
 /iconlookup.php
 /ImageEditor.php
 /ImageManager.php
-/image.php
-/Image.php
 /image.php
 /Image.php
 /images1.php
@@ -353,13 +329,9 @@
 /installer.php
 /install.php
 /INSTALL.php
-/install.php
-/INSTALL.php
 /invitation.php
 /invoice.php
 /io.php
-/i.php
-/I.php
 /i.php
 /I.php
 /_item.php
@@ -372,14 +344,10 @@
 /joomla.php
 /j.php
 /J.php
-/j.php
-/J.php
 /JSON.php
 /json.php
 /judging.php
 /k2.php
-/k.php
-/K.php
 /k.php
 /K.php
 /Lang.php
@@ -410,8 +378,6 @@
 /loop.php
 /l.php
 /L.php
-/l.php
-/L.php
 /lt_LT.php
 /mailform.php
 /mailmanweb.php
@@ -425,7 +391,6 @@
 /manage.php
 /manager.php
 /Manager.php
-/manager.php
 /manufacturers.php
 /media.php
 /memberlist.php
@@ -444,7 +409,6 @@
 /mime.php
 /misc.php
 /Misc.php
-/misc.php
 /mod_archive.php
 /mod_banners.php
 /mod_breadcrumbs.php
@@ -471,8 +435,6 @@
 /move.php
 /m.php
 /M.php
-/m.php
-/M.php
 /museum.php
 /mysqli.php
 /mysql.php
@@ -493,16 +455,10 @@
 /notification.php
 /n.php
 /N.php
-/n.php
-/N.php
-/object.php
-/Object.php
 /object.php
 /Object.php
 /offline.php
 /openid.php
-/o.php
-/O.php
 /o.php
 /O.php
 /options.php
@@ -550,8 +506,6 @@
 /post.php
 /p.php
 /P.php
-/p.php
-/P.php
 /pressrelease.php
 /print.php
 /privacy.php
@@ -567,8 +521,6 @@
 /proxy.php
 /pt_BR.php
 /publisher.php
-/q.php
-/Q.php
 /q.php
 /Q.php
 /query.php
@@ -605,8 +557,6 @@
 /router.php
 /r.php
 /R.php
-/r.php
-/R.php
 /rss.php
 /ru_RU.php
 /rvform.php
@@ -631,7 +581,6 @@
 /server_info.php
 /server.php
 /Server.php
-/server.php
 /session.php
 /sessionRead.php
 /sessions.php
@@ -654,8 +603,6 @@
 /spanish.php
 /specials.php
 /spellchecker.php
-/s.php
-/S.php
 /s.php
 /S.php
 /sponsors.php
@@ -683,7 +630,6 @@
 /sv_SE.php
 /table.php
 /Table.php
-/table.php
 /tag.php
 /tags.php
 /Tar.php
@@ -704,7 +650,6 @@
 /textarea.php
 /text.php
 /Text.php
-/text.php
 /thankform.php
 /theme.php
 /themes.php
@@ -722,8 +667,6 @@
 /tools.php
 /t.php
 /T.php
-/t.php
-/T.php
 /Transform.php
 /transform.php
 /Translate.php
@@ -738,8 +681,6 @@
 /update.php
 /upgrade_config.php
 /upgrade.php
-/u.php
-/U.php
 /u.php
 /U.php
 /uploadbplan.php
@@ -772,8 +713,6 @@
 /vote.php
 /v.php
 /V.php
-/v.php
-/V.php
 /vrtour.php
 /weblink.php
 /weblinks.php
@@ -790,8 +729,6 @@
 /workshop.php
 /w.php
 /W.php
-/w.php
-/W.php
 /wrapper.php
 /xcache.php
 /xml_domit_cache.php
@@ -802,7 +739,6 @@
 /xml_domit_xpath.php
 /xml.php
 /XML.php
-/xml.php
 /xmlrpc.php
 /xmlrpcs.php
 /xmlrpc_wrappers.php
@@ -810,8 +746,6 @@
 /xml_saxy_shared.php
 /xoopsformloader.php
 /xoops_version.php
-/x.php
-/X.php
 /x.php
 /X.php
 /XRDS.php
@@ -822,12 +756,8 @@
 /yadis.php
 /y.php
 /Y.php
-/y.php
-/Y.php
 /zip.lib.php
 /zip.php
 /zones.php
-/z.php
-/Z.php
 /z.php
 /Z.php

@@ -30,7 +30,7 @@
 /_layouts/download.aspx
 /newsiterule.aspx
 /sitedirectory/pages/category.aspx
-/mobile/newcomment.aspx  
+/mobile/newcomment.aspx
 /_layouts/1033/spscreate.aspx
 /_layouts/3082/menu.htc
 /_layouts/3082/editgrp.aspx
@@ -73,7 +73,7 @@
 /_layouts/selectmanagedproperty.aspx
 /exportwp.aspx
 /_layouts/variationlabels.aspx
-/mobile/default.aspx           
+/mobile/default.aspx
 /_layouts/wsrpmarkupproxy.aspx
 /mngsubwebs.aspx
 /_layouts/3082/rfpxform.aspx
@@ -114,14 +114,14 @@
 /_vti_bin/meetingsdisco.aspx
 /spcataddperm.aspx
 /_layouts/tnreord.aspx
-/_layouts/mobile/bloghome.aspx          
+/_layouts/mobile/bloghome.aspx
 /_layouts/postback.formserver.aspx
 /_layouts/addfiletype.aspx
 /_layouts/signaturedetailspngloader.formserver.aspx
 /bin
 /_layouts/3082/qstedit.aspx
 /addfiletype.aspx
-/_layouts/mobile/dispform.aspx  
+/_layouts/mobile/dispform.aspx
 /mysiteheader.aspx
 /_layouts/iviewhost.aspx
 /_layouts/3082/savetmpl.aspx
@@ -166,7 +166,7 @@
 /_layouts/1033/avreport.aspx
 /_layouts/3082/editproperty.aspx
 /_layouts/formresource.aspx
-/mobile/mobileformserver.aspx  
+/mobile/mobileformserver.aspx
 /_layouts/setrqacc.aspx
 /_layouts/3082/webdeleted.aspx
 /portalapi.aspx
@@ -177,7 +177,7 @@
 /_layouts/assetportalbrowser.aspx
 /spusageconfig.aspx
 /slnew.aspx
-/bdcadminui/exportbdcapplication.aspx  
+/bdcadminui/exportbdcapplication.aspx
 /mgrproperty.aspx
 /_layouts/3082/htmltrverify.aspx
 /_layouts/holdreport.aspx
@@ -347,7 +347,7 @@
 /progresspage.aspx
 /_layouts/1033/success.aspx
 /_layouts/3082/grpmbrs.aspx
-/mobile/delete.aspx            
+/mobile/delete.aspx
 /_layouts/1033/userdisp.aspx
 /_layouts/formserver.aspx
 /_layouts/1033/portalproperties.aspx
@@ -360,7 +360,7 @@
 /_layouts/3082/checkin.aspx
 /_layouts/success.aspx
 /_layouts/mobile/viewcomment.aspx
-/mobile/mblerror.aspx  
+/mobile/mblerror.aspx
 /_layouts/navoptions.aspx
 /mysite/person.aspx
 /rte2erowcolsize.aspx
@@ -372,7 +372,7 @@
 /_layouts/gear.aspx
 /reports/pages/default.aspx
 /keyword.aspx
-/mobile/dispform.aspx  
+/mobile/dispform.aspx
 /_layouts/3082/subedit.aspx
 /webswsdl.aspx
 /_layouts/osssearchresults.aspx
@@ -412,7 +412,7 @@
 /_layouts/1033/dws.aspx
 /_layouts/3082/workspce.aspx
 /excelserversettings.aspx
-/_layouts/bdcadminui/bdcentities.aspx           
+/_layouts/bdcadminui/bdcentities.aspx
 /_layouts/rte2ecell.aspx
 /versionsdisco.aspx
 /wrkmng.aspx
@@ -476,7 +476,7 @@
 /viewlsts.aspx
 /webpartgallerypickerpage.aspx
 /dwswsdl.aspx
-/_layouts/mobile/mbllogout.aspx   
+/_layouts/mobile/mbllogout.aspx
 /toolpane.aspx
 /doctrans.aspx
 /_layouts/fldedit.aspx
@@ -550,7 +550,7 @@
 /_layouts/3082/qstnew.aspx
 /rfpxform.aspx
 /_layouts/3082/newdwp.aspx
-/bdcadminui/bdcapplications.aspx    
+/bdcadminui/bdcapplications.aspx
 /managefeatures.aspx
 /_layouts/1033/wpprevw.aspx
 /infopage.aspx
@@ -560,10 +560,10 @@
 /_layouts/3082/editrole.aspx
 /_layouts
 /spusagesspsearchqueries.aspx
-/_layouts/bdcadminui/addbdcapplication.aspx  
+/_layouts/bdcadminui/addbdcapplication.aspx
 /_layouts/ewrfilter.aspx
 /_layouts/1033/aclinv.aspx
-/bdcadminui/addbdcapplication.aspx  
+/bdcadminui/addbdcapplication.aspx
 /_layouts/1033/spnewgroup.aspx
 /signaturedetails.formserver.aspx
 /_layouts/pageversioninfo.aspx
@@ -607,7 +607,7 @@
 /_layouts/1033/mysubs.aspx
 /profadminedit.aspx
 /_layouts/1033/regionalsetng.aspx
-/mobile/mbllists.aspx    
+/mobile/mbllists.aspx
 /_layouts/3082/searchscope.aspx
 /_layouts/cmsslwpeditview.aspx
 /categorypickerpopup.aspx
@@ -655,7 +655,7 @@
 /_vti_bin/_vti_adm/admin.dll
 /webusers.aspx
 /_layouts/groups.aspx
-/_layouts/mobile/mbllogin.aspx    
+/_layouts/mobile/mbllogin.aspx
 /forms.asmx
 /spusagesitereferrers.aspx
 /createwebpage.aspx
@@ -718,7 +718,7 @@
 /_layouts/1033/profmngr.aspx
 /_layouts/3082/htmltrredir.aspx
 /_layouts/3082/reorder.aspx
-/_layouts/mobile/mbllists.aspx    
+/_layouts/mobile/mbllists.aspx
 /_layouts/aspxform.aspx
 /_layouts/1033/hierarchyman.ascx
 /newalertfromsts.aspx
@@ -755,7 +755,7 @@
 /_layouts/reusabletextpicker.aspx
 /signaturedetailsloader.formserver.aspx
 /audience_chooser.aspx
-/bdcadminui/editbdcaction.aspx         
+/bdcadminui/editbdcaction.aspx
 /notesedit.aspx
 /_layouts/1033/proxy.aspx
 /_layouts/audience_view.aspx
@@ -775,7 +775,7 @@
 /default.aspx
 /webperm.aspx
 /confirmation.aspx
-/_layouts/bdcadminui/exportbdcapplication.aspx  
+/_layouts/bdcadminui/exportbdcapplication.aspx
 /lstman.aspx
 /_layouts/3082/audience_edit.aspx
 /versiondiff.aspx
@@ -788,7 +788,7 @@
 /_layouts/workflow.aspx
 /_layouts/reghost.aspx
 /_layouts/1033/instable.htm
-/_layouts/mobile/delete.aspx            
+/_layouts/mobile/delete.aspx
 /policyconfig.aspx
 /_layouts/infopage.aspx
 /excelservertrustedlocations.aspx
@@ -798,7 +798,7 @@
 /_vti_bin/sites.asmx
 /dspstswsdl.aspx
 /_layouts/3082/choosecs.aspx
-/_layouts/bdcadminui/bdcapplications.aspx    
+/_layouts/bdcadminui/bdcapplications.aspx
 /listgeneralsettings.aspx
 /_layouts/3082/iframe.htm
 /_layouts/signatureeula.formserver.aspx
@@ -989,7 +989,7 @@
 /_vti_bin/people.asmx
 /_vti_bin/webs.asmx
 /noteswizard4.aspx
-/_layouts/mobile/default.aspx           
+/_layouts/mobile/default.aspx
 /_layouts/3082/spmovelisting.aspx
 /_layouts/managedproperty.aspx
 /_app_bin
@@ -1014,7 +1014,7 @@
 /_layouts/1033/addgrp2.aspx
 /websdisco.aspx
 /_layouts/1033/audience_chooser.aspx
-/pages/forms/webfldr.aspx 
+/pages/forms/webfldr.aspx
 /_layouts/3082/notesedit.aspx
 /_layouts/srchvis.aspx
 /_layouts/discbar.aspx
@@ -1067,7 +1067,7 @@
 /newsbweb.aspx
 /_layouts/quicklinksdialog.aspx
 /_layouts/3082/audience_sched.aspx
-/_layouts/mobile/editform.aspx  
+/_layouts/mobile/editform.aspx
 /_layouts/3082/bin
 /_layouts/3082/editprms.aspx
 /_layouts/3082/reporthome.aspx
@@ -1086,7 +1086,7 @@
 /_layouts/remwrkfl.aspx
 /_layouts/scope.aspx
 /_vti_bin/spscrawl.asmx
-/_layouts/mobile/newcomment.aspx  
+/_layouts/mobile/newcomment.aspx
 /_layouts/3082/dmworkspacemgmt.aspx
 /displaymappings.aspx
 /_layouts/3082/bpcf.aspx
@@ -1131,7 +1131,7 @@
 /speditgroup.aspx
 /_layouts/3082/proxy.aspx
 /alertserror.aspx
-/mobile/editform.aspx  
+/mobile/editform.aspx
 /copyrole.aspx
 /searchdisco.aspx
 /_layouts/3082/listedit.aspx
@@ -1150,7 +1150,6 @@
 /contenttypeconvertersettings.aspx
 /_layouts/rte2etable.aspx
 /newlink.aspx
-/_layouts/1033/default.aspx 
 /_vti_pvt
 /_layouts/3082/aclinv.aspx
 /owssvr.dll
@@ -1286,7 +1285,7 @@
 /businessdatasynchronizer.aspx
 /_layouts/customizereport.aspx
 /_layouts/1033/useredit.aspx
-/_layouts/mobile/mobileformserver.aspx  
+/_layouts/mobile/mobileformserver.aspx
 /_layouts/doctrans.aspx
 /sitedata.asmx
 /quiklnch.aspx
@@ -1330,7 +1329,7 @@
 /_layouts/searchresults.aspx
 /propertyproperties.aspx
 /_layouts/3082/properties.aspx
-/bdcadminui/bdcentities.aspx           
+/bdcadminui/bdcentities.aspx
 /fldedit.aspx
 /_layouts/businessdatasynchronizer.aspx
 /_layouts/1033/lstman.aspx
@@ -1359,7 +1358,7 @@
 /wpeula.aspx
 /_layouts/spellchecker.aspx
 /templatepick.aspx
-/_layouts/mobile/mblerror.aspx  
+/_layouts/mobile/mblerror.aspx
 /_layouts/3082/autocat.aspx
 /userdisp.aspx
 /_layouts/editgrp.aspx
@@ -1368,7 +1367,7 @@
 /_layouts/reporting.aspx
 /_layouts/cmsslwpaddeditgroup.aspx
 /_layouts/deleteweb.aspx
-/mobile/mbllogin.aspx    
+/mobile/mbllogin.aspx
 /spusagesite.aspx
 /_layouts/viewgrouppermissions.aspx
 /sendtoofficialfile.aspx
@@ -1439,7 +1438,6 @@
 /usergroupwsdl.aspx
 /_layouts/3082/sitepp1.aspx
 /associatedgroups.aspx
-/_layouts/3082/default.aspx 
 /_layouts/themeweb.aspx
 /_layouts/1033/audience_list.aspx
 /microsoft.sharepoint.portal.admin.search.xml
@@ -1469,7 +1467,6 @@
 /runreport.aspx
 /_layouts/3082/importdata.aspx
 /microsoft.sharepoint.portal.singlesignon.xml
-/bdcadminui/addbdcapplication.aspx
 /spcf.aspx
 /_layouts/3082/catman.aspx
 /_layouts/3082/fldnew.aspx
@@ -1477,7 +1474,7 @@
 /_layouts/avreport.aspx
 /rtedialog.aspx
 /_layouts/bdcadminui/viewbdcapplication.aspx
-/_layouts/mobile/disppost.aspx  
+/_layouts/mobile/disppost.aspx
 /newdwp.aspx
 /_layouts/1033/role.aspx
 /copyutil.aspx
@@ -1510,7 +1507,7 @@
 /webpartpages.asmx
 /excelserversafedataprovider.aspx
 /_layouts/3082/speditgroup.aspx
-/mobile/bloghome.aspx          
+/mobile/bloghome.aspx
 /_layouts/3082/mngdisc.aspx
 /_layouts/1033/bin
 /_layouts/viewedit.aspx
@@ -1526,7 +1523,7 @@
 /_layouts/assetedithyperlink.aspx
 /_layouts/updatecopies.aspx
 /_layouts/1033/catpp1.aspx
-/_layouts/bdcadminui/editbdcaction.aspx         
+/_layouts/bdcadminui/editbdcaction.aspx
 /_layouts/updateschedule.aspx
 /addcontentsource.aspx
 /_vti_bin/sharepointemailws.asmx
@@ -1540,7 +1537,7 @@
 /createadaccount.aspx
 /_layouts/linkschecker.aspx
 /_layouts/3082/useconfirmation.aspx
-/_vti_inf.html 
+/_vti_inf.html
 /_layouts/1033/editgrp.aspx
 /spdisco.aspx
 /_layouts/1033/menubar.htc
@@ -1581,7 +1578,7 @@
 /_layouts/sendtoofficialfile.aspx
 /_layouts/3082/selcolor.htm
 /_layouts/1033/formedt.aspx
-/mobile/disppost.aspx  
+/mobile/disppost.aspx
 /_layouts/newtranslationmanagement.aspx
 /labelimage.aspx
 /_layouts/editprofile.aspx
@@ -1666,6 +1663,6 @@
 /_layouts/3082/searchsettings.aspx
 /_layouts/3082/accessdeniedpage.aspx
 /confirmalert.aspx
-/mobile/mbllogout.aspx   
+/mobile/mbllogout.aspx
 /profmain.aspx
 /_layouts/1033/cspp2.aspx

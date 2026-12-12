@@ -463,7 +463,6 @@
 /confidential
 /config
 /Config
-/config
 /.config
 /config/
 /config/aws-dev.json
@@ -514,8 +513,6 @@
 /configuration.xml
 /configure
 /configure.sh
-/config.xml
-/Config.xml
 /config.xml
 /Config.xml
 /config.yaml
@@ -672,8 +669,6 @@
 /data.sql
 /data.txt
 /data.xml
-/core
-/config
 /date.jsp
 /db/
 /db/backup.7z
@@ -736,7 +731,6 @@
 /default/
 /Default
 /.default
-/default/
 /default.conf
 /default.php
 /default.php~
@@ -1215,7 +1209,6 @@
 /Kind
 /K.jsp
 /km
-
 /l/
 /L/
 /labs
@@ -2021,7 +2014,6 @@
 /sentinel
 /server-status
 /servers
-/server-status
 /service/
 /services/
 /services-config.xml

@@ -259,7 +259,6 @@
 /backup.zip
 /.bak
 /base/
-/.bash_history
 /.bash_logout
 /.bash_profile
 /.bashrc
@@ -755,23 +754,6 @@
 /error_log.txt
 /error-log.txt
 /engine/libs/spaw/dialogs/dialog.php
-/.env
-/.environment
-/environment.rb
-/.env.php
-/err
-/error
-/error/
-/error.html
-/errorlog
-/.error_log
-/error_log
-/error-log
-/error.log
-/error.log.0
-/error_log.gz
-/error_log.txt
-/error-log.txt
 /_errors
 /errors/
 /errors/creation
@@ -2084,4 +2066,3 @@
 /.zip
 /zm_cms/spaw2/dialogs/dialog.php
 /zone-h.php
-

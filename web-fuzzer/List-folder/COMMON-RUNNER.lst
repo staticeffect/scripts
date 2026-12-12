@@ -65,9 +65,9 @@
 /ans/
 /apache
 /apache/logs/access_log
-/apache/logs/access.log 
+/apache/logs/access.log
 /apache/logs/error_log
-/apache/logs/error.log 
+/apache/logs/error.log
 /apc.html
 /apc.php
 /apc.txt
@@ -249,7 +249,6 @@
 /CHANGELOG.html
 /CHANGELOG.php
 /changelog.txt
-/c.php
 /class/
 /classes/
 /classes.html
@@ -1207,9 +1206,9 @@
 /HTTP
 /httpd
 /httpd/logs/access_log
-/httpd/logs/access.log 
+/httpd/logs/access.log
 /httpd/logs/error_log
-/httpd/logs/error.log 
+/httpd/logs/error.log
 /httpd.pid
 /HTTPFetcher.html
 /HTTPFetcher.php
@@ -1574,7 +1573,6 @@
 /login.html
 /loginlogo
 /login.php
-/login.php
 /login.txt
 /logo
 /logoff.html
@@ -1588,10 +1586,9 @@
 /logs
 /Logs
 /logs/access.log
-/logs/access.log 
 /logsaccess_log
 /logs/error_log
-/logs/error.log 
+/logs/error.log
 /log.txt
 /loop.html
 /loop.php
