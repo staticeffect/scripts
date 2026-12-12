@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
 # This file is part of nmaptocsv.
@@ -18,6 +18,8 @@
 #
 # You should have received a copy of the GNU Lesser General Public License
 # along with nmaptocsv.  If not, see <http://www.gnu.org/licenses/>.
+#
+# Modified 2026: ported from Python 2 to Python 3 (no change in behavior).
 
 # Global imports
 import sys
@@ -52,38 +54,38 @@ parser.option_groups.extend([mandatory_grp, output_grp])
 
 # Handful patterns
 #-- IP regex
-p_ip_elementary = '(?:[\d]{1,3})\.(?:[\d]{1,3})\.(?:[\d]{1,3})\.(?:[\d]{1,3})'
-p_mac_elementary = '[0-9a-fA-F][0-9a-fA-F]:){5}([0-9a-fA-F][0-9a-fA-F]'
+p_ip_elementary = r'(?:[\d]{1,3})\.(?:[\d]{1,3})\.(?:[\d]{1,3})\.(?:[\d]{1,3})'
+p_mac_elementary = r'[0-9a-fA-F][0-9a-fA-F]:){5}([0-9a-fA-F][0-9a-fA-F]'
 
 # Nmap Normal Output patterns
 #-- Target
-p_ip_nmap5 = 'Interesting.*on\s(?:(?P<fqdn_nmap5>.*) (?=\((?P<ip_nmap5>%s)\)))|Interesting.*on\s(?P<ip_only_nmap5>.*)\:' % p_ip_elementary
-p_ip_nmap6 = 'Nmap.*for\s(?:(?P<fqdn_nmap6>.*) (?=\((?P<ip_nmap6>%s)\)))|Nmap.*for\s(?P<ip_only_nmap6>%s)$' % (p_ip_elementary, p_ip_elementary)
+p_ip_nmap5 = r'Interesting.*on\s(?:(?P<fqdn_nmap5>.*) (?=\((?P<ip_nmap5>%s)\)))|Interesting.*on\s(?P<ip_only_nmap5>.*)\:' % p_ip_elementary
+p_ip_nmap6 = r'Nmap.*for\s(?:(?P<fqdn_nmap6>.*) (?=\((?P<ip_nmap6>%s)\)))|Nmap.*for\s(?P<ip_only_nmap6>%s)$' % (p_ip_elementary, p_ip_elementary)
 
-p_ip = re.compile('%s|%s' % (p_ip_nmap5, p_ip_nmap6))
+p_ip = re.compile(r'%s|%s' % (p_ip_nmap5, p_ip_nmap6))
 
 #-- Port header
-p_port_header = re.compile('^(?P<port>PORT)\s+(?P<state>STATE)\s+(?P<service>SERVICE)\s+(?P<reason>REASON\s*)?(?P<version>VERSION$)?')
+p_port_header = re.compile(r'^(?P<port>PORT)\s+(?P<state>STATE)\s+(?P<service>SERVICE)\s+(?P<reason>REASON\s*)?(?P<version>VERSION$)?')
 
 #-- Port finding
-p_port_without_reason = re.compile('^(?P<number>[\d]+)\/(?P<protocol>tcp|udp)\s+(?:open|open\|filtered)\s+(?P<service>[\w\S]*)(?:\s*(?P<version>.*))?$')
-p_port_with_reason = re.compile('^(?P<number>[\d]+)\/(?P<protocol>tcp|udp)\s+(?:open|open\|filtered)\s+(?P<service>[\w\S]*)\s+(?P<reason>.* ttl [\d]+)\s+(?:\s*(?P<version>.*))$')
+p_port_without_reason = re.compile(r'^(?P<number>[\d]+)\/(?P<protocol>tcp|udp)\s+(?:open|open\|filtered)\s+(?P<service>[\w\S]*)(?:\s*(?P<version>.*))?$')
+p_port_with_reason = re.compile(r'^(?P<number>[\d]+)\/(?P<protocol>tcp|udp)\s+(?:open|open\|filtered)\s+(?P<service>[\w\S]*)\s+(?P<reason>.* ttl [\d]+)\s+(?:\s*(?P<version>.*))$')
 
 #-- Script output finding
-p_script = re.compile('^\|[\s|\_](?P<script>.*)$')
+p_script = re.compile(r'^\|[\s|\_](?P<script>.*)$')
 
 #-- MAC address
-p_mac = re.compile('MAC Address:\s(?P<mac_addr>(%s))\s\((?P<mac_vendor>.*)\)' % p_mac_elementary)
+p_mac = re.compile(r'MAC Address:\s(?P<mac_addr>(%s))\s\((?P<mac_vendor>.*)\)' % p_mac_elementary)
 
 #-- OS detection (pattern order is important, the latter position the more precise and reliable the information is)
-p_os = re.compile('(?:^Service Info: OS|^OS|\s+OS|^OS details|smb-os-discovery|\|):\s(?P<os>[^;]+)')
+p_os = re.compile(r'(?:^Service Info: OS|^OS|\s+OS|^OS details|smb-os-discovery|\|):\s(?P<os>[^;]+)')
 
 #-- Network distance
-p_network_dist = re.compile('Network Distance:\s(?P<hop_number>\d+)\shops?')
+p_network_dist = re.compile(r'Network Distance:\s(?P<hop_number>\d+)\shops?')
 
 # Nmap Grepable output 
 #-- Target, Ports
-p_grepable = re.compile('(?P<whole_line>^Host:\s.*)')
+p_grepable = re.compile(r'(?P<whole_line>^Host:\s.*)')
 
 
 # Handful functions
@@ -123,7 +125,7 @@ def extract_matching_pattern(regex, group_name, unfiltered_list):
         @rtype : the string value
     """
     result = ''
-    filtered_list = filter(regex.search, unfiltered_list)
+    filtered_list = list(filter(regex.search, unfiltered_list))
     
     if len(filtered_list) == 1:
         filtered_string = ''.join(filtered_list)
@@ -268,9 +270,9 @@ def split_grepable_match(raw_string):
     splitted_fields = raw_string.split("\t")
     
     # Patterns
-    p_host = re.compile('Host:\s(?P<ip>%s)\s+\((?P<fqdn>|.*)\)' % p_ip_elementary) 
-    p_ports = re.compile('Ports:\s+(?P<ports>.*)/')
-    p_os = re.compile('OS:\s(?P<os>.*)')
+    p_host = re.compile(r'Host:\s(?P<ip>%s)\s+\((?P<fqdn>|.*)\)' % p_ip_elementary) 
+    p_ports = re.compile(r'Ports:\s+(?P<ports>.*)/')
+    p_os = re.compile(r'OS:\s(?P<os>.*)')
     
     # Extracted named-group matches
     IP_str = extract_matching_pattern(p_host, 'ip', splitted_fields)
@@ -285,7 +287,7 @@ def split_grepable_match(raw_string):
     all_ports = ports_str.split(', ')
     
     # Keep only open ports
-    open_ports_list = filter(lambda p: '/open/' in p, all_ports)
+    open_ports_list = list(filter(lambda p: '/open/' in p, all_ports))
     
     for open_port in open_ports_list:
         # Extract each field from the format [port number / state / protocol / owner / service / rpc info / version info]
@@ -468,7 +470,7 @@ def repeat_attributes(attribute_list):
         @rtype : a list consisting of length equal attribute list
     """
     max_number = len(max(attribute_list, key=len))
-    attribute_list = map(lambda x: x * max_number, attribute_list)
+    attribute_list = [x * max_number for x in attribute_list]
     
     return attribute_list
 
@@ -486,7 +488,7 @@ def generate_csv(fd, results, options):
             csv_header = [format_item.upper() for format_item in splitted_options_format]
             spamwriter.writerow(csv_header)
         
-        for IP in sorted(results.iterkeys()):
+        for IP in sorted(results.keys(), key=int):
             formatted_attribute_list = []
             
             for index,format_item in enumerate(splitted_options_format):
@@ -495,12 +497,12 @@ def generate_csv(fd, results, options):
             
             formatted_attribute_list = repeat_attributes(formatted_attribute_list)
             
-            for line_to_write in itertools.izip(*formatted_attribute_list):
+            for line_to_write in zip(*formatted_attribute_list):
                 spamwriter.writerow(list(line_to_write))
             
             # Print a newline if asked
             if not options.no_newline:
-                spamwriter.writerow('')
+                spamwriter.writerow([])
 
     return
 
@@ -516,7 +518,7 @@ def main():
     
     # Input descriptor
     if options.input != None:
-        fd_input = open(options.input, 'rb')
+        fd_input = open(options.input, 'r', encoding='utf-8', errors='replace')
     else:
         # No input file specified, reading from stdin
         fd_input = sys.stdin
@@ -527,7 +529,7 @@ def main():
      
     # Output descriptor
     if options.output != None:
-        fd_output = open(options.output, 'wb')
+        fd_output = open(options.output, 'w', newline='', encoding='utf-8')
     else:
         # No output file specified, writing to stdout
         fd_output = sys.stdout

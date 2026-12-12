@@ -1,38 +1,69 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 # coding: utf-8
+"""
+Split masscan XML output into one host list per open port.
 
-from __future__ import print_function
+masscan is fast at sweeping huge ranges for a few ports. This turns its
+results into simple lists you can hand straight to nmap for a deeper look:
+
+    masscan -p80,443,445 10.0.0.0/8 -oX results.xml
+    python3 scanconvert.py results.xml
+    nmap -iL results-port445.list -p445 -sV -oA port445
+
+Output files go next to the input file, named <input>-port<N>.list
+(UDP ports get <input>-port<N>-udp.list). One IP per line, no duplicates.
+"""
+
 import os
 import sys
-from collections import defaultdict as ddict
+from collections import defaultdict
+
 try:
     from defusedxml.ElementTree import parse
 except ImportError:
-    print("defusedxml not found, downgrading to builtin XML parsing library.")
+    print("defusedxml not found, using Python's built-in XML parser instead.")
+    print("(Install it with: python3 -m pip install defusedxml)")
     from xml.etree.ElementTree import parse
 
-if sys.argv[1] is None:
-    raise SystemExit("need a file to convert")
-if not os.path.exists(sys.argv[1]):
-    raise SystemExit("File {} does not exist".format(sys.argv[1]))
 
-# keep file name, to use for outputs
-name = os.path.splitext(sys.argv[1])[0]
+def main():
+    if len(sys.argv) < 2:
+        raise SystemExit("Usage: python3 scanconvert.py <masscan-output.xml>")
+    infile = sys.argv[1]
+    if not os.path.exists(infile):
+        raise SystemExit("File {} does not exist".format(infile))
 
-# parse file, extract hosts, map by open port found
-et = parse(sys.argv[1])
-et.findall('host')
-xhosts = et.findall('host')
-portmap = ddict(list)
-for xhost in xhosts:
-    _hostaddr = xhost.getchildren()[0].items()[1][1]
-    _port = xhost.getchildren()[1].getchildren()[0].items()[1][1]
-    portmap[_port].append(_hostaddr)
+    # keep file name (without extension) to use for outputs
+    name = os.path.splitext(infile)[0]
 
-# dump to files corresponding to each port name
-for port, hosts in portmap.iteritems():
-    outname = '{}-port{}.list'.format(name, port)
-    with open(outname, 'w') as ofd:
-        for host in hosts:
-            ofd.write('{}\n'.format(host))
-    print("wrote {}".format(outname))
+    # parse file, extract hosts, map by open port found
+    portmap = defaultdict(dict)  # (port, protocol) -> {ip: None}, keeps order, no dupes
+    for xhost in parse(infile).getroot().iter("host"):
+        address = xhost.find("address")
+        if address is None or not address.get("addr"):
+            continue
+        ip = address.get("addr")
+        for port in xhost.iter("port"):
+            state = port.find("state")
+            if state is not None and state.get("state") != "open":
+                continue
+            portid = port.get("portid")
+            if portid:
+                portmap[(portid, port.get("protocol", "tcp"))][ip] = None
+
+    if not portmap:
+        print("No open ports found in {}".format(infile))
+        return
+
+    # dump to files corresponding to each port
+    for (port, proto), hosts in sorted(portmap.items(), key=lambda kv: (int(kv[0][0]), kv[0][1])):
+        suffix = "" if proto == "tcp" else "-" + proto
+        outname = "{}-port{}{}.list".format(name, port, suffix)
+        with open(outname, "w") as ofd:
+            for host in hosts:
+                ofd.write("{}\n".format(host))
+        print("wrote {} ({} hosts)".format(outname, len(hosts)))
+
+
+if __name__ == "__main__":
+    main()
