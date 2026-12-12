@@ -1,5 +1,6 @@
 # Output files the scripts generate
 *.csv
+logs/
 
 # Python
 __pycache__/
