@@ -31,7 +31,22 @@ It will:
 
 ## Wordlists
 
-The `List-folder/` directory holds ~45 fuzzing lists (common directories, filenames by platform, backup files, and so on). Pick whichever fits the target — for example `TopCommon.lst` for a quick pass, or `Filenames-PHP-Full.lst` against a PHP app.
+The `List-folder/` directory holds the fuzzing lists the menu offers. Pick whichever fits the target.
+
+**Original lists** (no prefix) — the set built up over years: common directories, filenames by platform, backup files, and so on. For example `TopCommon.lst` for a quick pass, or `Filenames-PHP-Full.lst` against a PHP app. These have been cleaned up: Unix line endings, duplicate entries removed (original order kept), blank lines dropped.
+
+**`seclists-*` lists** — current web-content discovery lists imported from [SecLists](https://github.com/danielmiessler/SecLists) (MIT license), reformatted to match this tool (a leading `/` on every entry, comments and blanks stripped, deduplicated). Source commit `91d7294`, pulled 2026-12-12.
+
+| List | Entries | Good for |
+|---|---|---|
+| `seclists-common.lst` | ~4.7k | Fast first pass |
+| `seclists-big.lst` | ~20k | Broader common-paths sweep |
+| `seclists-raft-small-dirs.lst` / `-medium-dirs.lst` | ~20k / ~30k | Directories, by depth |
+| `seclists-raft-small-files.lst` / `-medium-files.lst` | ~11k / ~17k | Files, by depth |
+| `seclists-dirbuster-2.3-small.lst` | ~88k | Large directory brute force |
+| `seclists-dirbuster-2.3-medium.lst` | ~220k | Very large brute force (slow) |
+
+Refresh the SecLists ones any time by re-pulling from the upstream project.
 
 ## What changed from the 2019 version
 

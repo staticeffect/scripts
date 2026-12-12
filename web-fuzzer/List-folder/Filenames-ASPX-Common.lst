@@ -106,7 +106,6 @@
 /categories/viewcategory.aspx
 /category.aspx
 /CHANGELOG.aspx
- Citrix
 /Citrix/MetaFrame/auth/login.aspx
 /classes.aspx
 /class.phpmailer.aspx
@@ -172,7 +171,6 @@
 /csshelpers.aspx
 /currencies.aspx
 /customers.aspx
- Cute Editor ASP.NET Remote File Disclosure ( CVE 2009-4665 )
 /CuteSoft_Client/CuteEditor/Load.ashx?type=image&file=../../../web.config
 /cyec_2002.aspx
 /da_DK.aspx
@@ -216,7 +214,6 @@
 /details.aspx
 /diff.aspx
 /dig_exhib.aspx
- DotNetNuke / File Upload
 /download.aspx
 /downloads.aspx
 /eaccelerator.aspx
@@ -432,11 +429,9 @@
 /login.aspx
 /logoff.aspx
 /logout.aspx
- Logs
 /logs.aspx
 /loop.aspx
 /lt_LT.aspx
- Luftguitar CMS/File upload
 /mail.aspx
 /mailform.aspx
 /mailmanweb.aspx
@@ -509,7 +504,6 @@
 /mod_wrapper.aspx
 /mono/1.1/index.aspx
 /move.aspx
- MS Sharepoint
 /museum.aspx
 /mycategories.aspx
 /mysql.aspx
@@ -576,7 +570,6 @@
 /php_http_proxy.aspx
 /phpinfo.aspx
 /phpmailer.aspx
- PHPnuke/Remote File Download
 /php_text_cache.aspx
 /PlainHTTPFetcher.aspx
 /pl_PL.aspx
@@ -587,7 +580,6 @@
 /popup_image.aspx
 /post.aspx
 /posting.aspx
- Potentially interesting folder
 /pressrelease.aspx
 /print.aspx
 /privacy.aspx
@@ -634,7 +626,6 @@
 /route.aspx
 /router.aspx
 /rss.aspx
- RSS or Atom feed
 /ru_RU.aspx
 /rvform.aspx
 /rvscronjobctrl.aspx
@@ -644,7 +635,6 @@
 /sample03.aspx
 /sample04.aspx
 /sampleposteddata.aspx
- Sample scripts
 /s.aspx
 /S.aspx
 /schinese.aspx
@@ -676,13 +666,11 @@
 /single.aspx
 /siteadmin/index.aspx
 /siteadmin/login.aspx
-|_  /sitecore%20modules/staging/service/api.asmx
+/sitecore%20modules/staging/service/api.asmx
 /sitecore/admin/ShowConfig.aspx
 /sitecore/admin/stats.aspx
 /sitecore/admin/unlock_admin.aspx
 /sitecore/login/default.aspx
- Sitecore.NET (CMS)
- Sitecore.NET login page
 /sitemap.aspx
 /Smarty.class.aspx
 /smtp.aspx
