@@ -6,8 +6,9 @@ Two helpers for a fast-sweep-then-deep-scan workflow: use **masscan** to find op
 |---|---|---|
 | `scanconvert.py` | masscan XML output (`-oX`) | One text file per open port, listing the hosts that have it open, ready for `nmap -iL` |
 | `nmaptocsv.py` | nmap normal (`-oN`) or grepable (`-oG`) output | A CSV with one row per open port |
+| `sslscan_csv.py` | a text file of targets (one IP/host per line) | A CSV of the accepted TLS ciphers per target |
 
-Both run on **Python 3**. Nothing else needs to be installed (see the optional `defusedxml` note below).
+All three run on **Python 3**. Nothing else needs to be installed (see the optional `defusedxml` note below).
 
 ---
 
@@ -107,3 +108,50 @@ python3 nmaptocsv.py -i port445.nmap -o port445.csv -d "," -n -f ip-port-service
 ```
 
 Only **open** (and `open|filtered`) ports are included. Hosts are sorted by IP address.
+
+---
+
+## sslscan_csv.py
+
+Runs [`sslscan`](https://github.com/rbsec/sslscan) against a list of targets and collects the **accepted** TLS ciphers into a single CSV — handy for reviewing or reporting on TLS configs across many hosts at once.
+
+### Usage
+
+Put one target per line in a text file (IP or hostname, optionally `host:port`):
+
+```
+www.example.com
+93.184.216.34
+mail.example.com:465
+```
+
+Then run:
+
+```bash
+python3 sslscan_csv.py targets.txt
+```
+
+It writes `sslscan.csv` in the current directory:
+
+```
+Target,Protocol,Cipher,Bits
+www.example.com,TLSv1.2,ECDHE-RSA-AES256-GCM-SHA384,256
+www.example.com,TLSv1.3,TLS_AES_256_GCM_SHA384,256
+```
+
+### Requirements
+
+- `sslscan` installed and on your PATH (`brew install sslscan`, `sudo apt install sslscan`, or already on Kali).
+- Rejected ciphers and non-cipher lines are ignored. If a target can't be scanned, it's skipped with a note and the run continues.
+
+### What changed from the 2017 version
+
+The original (moved here from the old `SSLScan-to-CSV` repo) was Python 2 and had a few issues; this version:
+
+- **Runs on Python 3** — `subprocess` output is now decoded from bytes before parsing.
+- **Actually runs** — the original had typographic "smart quotes" pasted into the code, which Python can't parse.
+- **Handles modern sslscan** — strips terminal colour codes so the columns line up.
+- **Writes a proper CSV** with a header row (via Python's `csv` module) instead of a hand-built string.
+- **Fails more gracefully** — a clear message if `sslscan` isn't installed, and a skipped target doesn't kill the whole run.
+
+Only run this against hosts you own or have permission to test.
